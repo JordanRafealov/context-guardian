@@ -44,7 +44,7 @@ On session start, if a checkpoint exists (< 24h old), it's automatically injecte
 ## Installation
 
 ```bash
-git clone https://github.com/JordanRafealov/context-guardian.git
+git clone https://github.com/AISystemsSociety/context-guardian.git
 cd context-guardian
 bash install.sh
 ```
