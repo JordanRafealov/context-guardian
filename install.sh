@@ -25,7 +25,6 @@ cp "$SCRIPT_DIR/scripts/session-resume.sh" "$SCRIPTS_DIR/"
 cp "$SCRIPT_DIR/scripts/compact-reload.sh" "$SCRIPTS_DIR/"
 chmod +x "$SCRIPTS_DIR/context-guardian.sh"
 chmod +x "$SCRIPTS_DIR/context-gate.sh"
-chmod +x "$SCRIPTS_DIR/context-resume.sh" 2>/dev/null
 chmod +x "$SCRIPTS_DIR/session-resume.sh"
 chmod +x "$SCRIPTS_DIR/compact-reload.sh"
 

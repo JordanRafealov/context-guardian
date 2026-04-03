@@ -9,7 +9,7 @@ CHECKPOINT_FILE="$HOME/.claude/checkpoints/CHECKPOINT.md"
 echo "0" > "$COUNTER_FILE"
 
 echo "POST-COMPACTION: Context compacted. Counter reset to 0."
-echo "Re-read CLAUDE.md and MEMORY.md for full context."
+echo "Re-read CLAUDE.md for full context."
 
 # Re-inject checkpoint if it exists
 if [ -f "$CHECKPOINT_FILE" ]; then
